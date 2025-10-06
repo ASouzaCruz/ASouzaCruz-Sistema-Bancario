@@ -1,0 +1,107 @@
+=============================================================
+              SISTEMA BANCÁRIO EM C++
+=============================================================
+
+Descrição:
+-----------
+Este projeto implementa um sistema bancário simples, desenvolvido
+em linguagem C++ utilizando conceitos de orientação a objetos.
+
+O sistema permite criar contas, realizar depósitos, saques e
+transferências entre contas, além de exibir saldos e informações
+detalhadas dos clientes.
+
+-------------------------------------------------------------
+
+Requisitos:
+-------------------------------------------------------------
+- Compilador C++ (recomendado: TDM-GCC ou MinGW)
+- Utilitário "make" instalado
+- Opcional: Visual Studio Code para edição e execução
+
+Para verificar a instalação do compilador, execute:
+    g++ --version
+
+-------------------------------------------------------------
+Compilação:
+-------------------------------------------------------------
+1. Abra o terminal (Prompt de Comando ou PowerShell).
+2. Acesse o diretório do projeto:
+       cd C:\sistema\Sistema-Bancario
+3. Execute o comando:
+       mingw32-make
+
+O Makefile criará as pastas necessárias e gerará o executável:
+       bin\SistemaBancario.exe
+
+-------------------------------------------------------------
+Execução:
+-------------------------------------------------------------
+Após a compilação bem-sucedida, execute o programa com:
+       bin\SistemaBancario.exe
+
+O menu principal será exibido:
+
+===== MENU BANCARIO =====
+1 - Criar nova conta
+2 - Depositar
+3 - Sacar
+4 - Transferir (uma conta)
+5 - Transferir (duas contas)
+6 - Exibir saldos
+7 - Exibir informacoes
+0 - Sair
+Escolha uma opcao:
+
+-------------------------------------------------------------
+Funcionalidades:
+-------------------------------------------------------------
+1 - Criar nova conta
+    Cadastra um cliente com nome, CPF, número da conta e saldo inicial.
+
+2 - Depositar
+    Aumenta o saldo de uma conta existente.
+
+3 - Sacar
+    Diminui o saldo da conta, verificando se há saldo suficiente.
+
+4 - Transferir (uma conta)
+    Transfere um valor de uma conta para outra.
+
+5 - Transferir (duas contas)
+    Divide o valor igualmente entre duas contas de destino.
+
+6 - Exibir saldos
+    Mostra o saldo atual de todas as contas cadastradas.
+
+7 - Exibir informacoes
+    Mostra nome, CPF, número da conta e saldo de cada cliente.
+
+0 - Sair
+    Encerra o programa.
+
+-------------------------------------------------------------
+Limpeza dos Arquivos Gerados:
+-------------------------------------------------------------
+Para remover os arquivos compilados e diretórios criados:
+       mingw32-make clean
+
+-------------------------------------------------------------
+Informações Técnicas:
+-------------------------------------------------------------
+- Linguagem: C++
+- Padrão: C++17
+- Compilador: g++
+- Ambiente de desenvolvimento: Windows + VS Code
+
+-------------------------------------------------------------
+Possíveis Melhorias Futuras:
+-------------------------------------------------------------
+- Salvamento e leitura de contas em arquivo.
+- Controle de login com senha por cliente.
+- Implementação de juros e tipos de contas.
+- Geração de relatórios de movimentações.
+
+
+=============================================================
+# Sistema-Bancario
